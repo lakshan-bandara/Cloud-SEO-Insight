@@ -1,6 +1,6 @@
 # 🚀 Cloud-SEO-Insight
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lakshan/Cloud-SEO-Insight/blob/main/Cloud_SEO_Insight.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lakshan-bandara/Cloud-SEO-Insight/blob/main/Cloud_SEO_Insight.ipynb)
 ![Lighthouse](https://img.shields.io/badge/Lighthouse-v10.0.0-orange?logo=googlelighthouse)
 ![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
 
