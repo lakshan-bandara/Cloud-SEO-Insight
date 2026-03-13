@@ -30,10 +30,11 @@
 2. **Setup**: Run the `🛠️ Initial Setup` cell to install Lighthouse and required dependencies.
 3. **Audit**:
    - Paste the **Website URL** you want to audit.
-   - Choose a name for your report.
+   - Choose a **Report Name** for your file.
    - Select if you want to save to **Google Drive**.
    - Run the cell!
-4. **View Report**: Download the generated HTML file or check your Google Drive folder (`MyDrive/Lighthouse_Audits`).
+4. **Download**: Run the `📥 Download Audit Report` cell to save the report to your local machine.
+5. **View Report**: Open the downloaded HTML file in any browser or check your Google Drive folder (`MyDrive/Lighthouse_Audits`).
 
 ---
 
